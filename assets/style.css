@@ -151,17 +151,27 @@ img { max-width: 100%; display: block; }
   align-items: center;
   justify-content: space-between;
 }
-.logo-block {
+.logo-block { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.logo-chip {
   display: flex;
   align-items: center;
-  background: #fff;
   justify-content: center;
   width: 68px;
   height: 68px;
+  background: #fff;
   border-radius: 50%;
   flex-shrink: 0;
 }
-.logo-block img { height: 50px; width: auto; }
+.logo-chip img { height: 50px; width: auto; }
+.logo-text-wrap { display: flex; flex-direction: column; font-family: 'Oswald', sans-serif; text-transform: uppercase; white-space: nowrap; }
+.logo-text { font-weight: 700; font-size: 1.35rem; line-height: 1.1; letter-spacing: 0.05em; color: #fff; }
+.logo-sub { font-weight: 500; font-size: 0.86rem; line-height: 1.3; letter-spacing: 0.16em; color: var(--gold); }
+.logo-tag { font-family: 'Poppins', sans-serif; font-size: 0.66rem; line-height: 1.4; text-transform: none; color: rgba(255,255,255,0.8); }
+@media (max-width: 360px) {
+  .logo-block { gap: 9px; }
+  .logo-chip { width: 54px; height: 54px; }
+  .logo-chip img { height: 40px; }
+}
 .nav-links {
   display: flex;
   align-items: center;
