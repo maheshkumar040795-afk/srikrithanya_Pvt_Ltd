@@ -146,7 +146,7 @@ img { max-width: 100%; display: block; }
 .nav-container {
   max-width: 1180px;
   margin: 0 auto;
-  padding: 2px 24px;
+  padding: 4px 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -155,11 +155,13 @@ img { max-width: 100%; display: block; }
   display: flex;
   align-items: center;
   background: #fff;
-  padding: 6px 14px;
-  border-radius: 4px;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
   flex-shrink: 0;
 }
-.logo-block img { height: 60px; width: auto; }
+.logo-block img { height: 50px; width: auto; }
 .nav-links {
   display: flex;
   align-items: center;
