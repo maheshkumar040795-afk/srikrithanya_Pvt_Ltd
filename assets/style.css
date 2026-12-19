@@ -146,42 +146,20 @@ img { max-width: 100%; display: block; }
 .nav-container {
   max-width: 1180px;
   margin: 0 auto;
-  padding: 12px 24px;
+  padding: 2px 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-.logo-block { display: flex; align-items: center; gap: 12px; }
-.logo-chip {
-  background: #fff;
-  border-radius: 50%;
-  width: 52px;
-  height: 52px;
+.logo-block {
   display: flex;
   align-items: center;
-  justify-content: center;
-  padding: 6px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  background: #fff;
+  padding: 6px 14px;
+  border-radius: 4px;
   flex-shrink: 0;
 }
-.logo-block img { height: 40px; width: auto; }
-.logo-text-wrap { display: flex; flex-direction: column; line-height: 1.1; }
-.logo-text {
-  font-family: 'Oswald', sans-serif;
-  font-weight: 700;
-  font-size: 1.12rem;
-  letter-spacing: 0.03em;
-  color: #fff;
-}
-.logo-text span { color: var(--gold); }
-.logo-tag {
-  font-size: 0.6rem;
-  letter-spacing: 0.18em;
-  color: var(--maroon-500);
-  font-weight: 600;
-  text-transform: uppercase;
-  margin-top: 2px;
-}
+.logo-block img { height: 60px; width: auto; }
 .nav-links {
   display: flex;
   align-items: center;
@@ -783,11 +761,8 @@ img { max-width: 100%; display: block; }
 }
 @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
-.footer-brand { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
-.footer-brand .logo-chip { width: 50px; height: 50px; }
-.footer-brand img { height: 38px; }
-.footer-brand-name { font-family:'Oswald',sans-serif; font-weight: 700; color: #fff; font-size: 1.05rem; }
-.footer-brand-tag { font-size: 0.68rem; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; }
+.footer-brand { display: inline-block; background: #fff; border-radius: 6px; padding: 14px 18px; margin-bottom: 16px; }
+.footer-brand img { width: 170px; height: auto; }
 .footer p { font-size: 0.9rem; line-height: 1.7; }
 .footer h4 {
   color: var(--gold);
